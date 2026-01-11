@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  min-height: 100vh;
+  color: #333;
+}
+
+.navbar {
+  padding: 12px 24px;
+}
+
+.navbar-brand h4 {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.navbar a {
+  color: #eaeaea;
+  margin-right: 14px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 420px;
+  background: #ffffff;
+  padding: 28px;
+  margin-top: 60px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.container.mt-4 {
+  max-width: 640px;
+  padding: 24px;
+}
+
+h1, h2, h3 {
+  text-align: center;
+  margin-bottom: 22px;
+  font-weight: 600;
+  color: #222;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+input.form-control,
+input[type="number"],
+input[type="date"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: #ffffff;
+  color: #333333;
+  caret-color: #333333;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.15);
+}
+
+button,
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px !important;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #1976d2;
+  border: none;
+}
+
+.btn-success {
+  background-color: #2e7d32;
+  border: none;
+}
+
+.btn-danger {
+  background-color: #d32f2f;
+  border: none;
+}
+
+.btn-secondary {
+  background-color: #757575;
+  border: none;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
+
+.table .btn {
+  width: auto;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.alert {
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.table {
+  margin-top: 20px;
+}
+
+.table th {
+  background: #263238;
+  color: #ffffff;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+p {
+  text-align: center;
+  margin-top: 16px;
+}
+
+p span {
+  font-weight: 500;
+}
+
+.d-flex.justify-content-center button {
+  width: auto;
+  padding: 6px 12px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin-top: 30px;
+    padding: 22px;
+  }
+}
